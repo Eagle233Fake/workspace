@@ -1,0 +1,13 @@
+{
+  "name": "workspace",
+  "private": true,
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "scripts": {
+    "openspec": "openspec"
+  },
+  "devDependencies": {
+    "@fission-ai/openspec": "2.5.0"
+  }
+}

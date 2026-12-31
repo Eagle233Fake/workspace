@@ -1,0 +1,6 @@
+schema: workspace
+operations:
+  archive:
+    guidance:
+      - 归档前检查 tasks.md 中的知识同步结论、回归证据及未完成项。缺失时先补核，不直接归档。
+      - 核对最新主分支与本次变更涉及的知识和规范。冲突未决时先报告差异，避免覆盖其他需求的更新。
