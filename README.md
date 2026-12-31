@@ -34,7 +34,7 @@ project/
 
 1. AI 按需查阅项目知识和相关代码，创建独立的 Workspace 工作树。先写提案、行为规范和实现设计，再按[中文模板](openspec/schemas/workspace/templates/tech-design.md)生成技术设计。
 2. 需求提出人审阅并明确批准后，AI 才能拆分任务和创建业务工作树。批准前可以提出修改意见。OpenSpec 根据文件判断任务是否就绪，人工批准由执行者核对，CLI 不验证审批身份。
-3. 逐项[测试、实施和回归](knowledge/testing.md)，在任务清单中记录证据和知识同步结论。每个涉及的仓库分别提出 PR，互相引用。归档前核对最新规范与知识。
+3. 逐项[测试、实施和回归](knowledge/testing.md)，在任务清单中记录证据和知识同步结论。先完成各业务仓库 PR 的验收与合入，核对最新规范与知识并完成 OpenSpec 归档后，再提交 Workspace PR 并关联业务 PR。
 
 ## Git 与 OpenSpec 操作示例
 
